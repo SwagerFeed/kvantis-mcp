@@ -1,5 +1,7 @@
 # Kvantis MCP Server
 
+[![Kvantis MCP connector](https://glama.ai/mcp/connectors/io.github.SwagerFeed/kvantis/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.SwagerFeed/kvantis)
+
 Manage cloud servers from AI agents. The Kvantis MCP server lets Claude, Cursor, VS Code (Copilot agent mode) or any
 [Model Context Protocol](https://modelcontextprotocol.io) client compare plans, deploy a VPS, check its status and clean
 up — on **Vultr, Hetzner, DigitalOcean and Linode**, paid from one prepaid balance topped up in crypto, no KYC.
