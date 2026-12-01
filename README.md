@@ -76,11 +76,18 @@ Ready-to-copy files are in [`examples/`](examples).
 | `list_plans` | Plans (Atom, Spark, Core, Turbo, Titan): vCPU, RAM, disk, traffic, monthly and hourly price, regions | no key needed |
 | `list_regions` | Data-center locations in 35+ cities | no key needed |
 | `list_os` | Installable operating systems | no key needed |
+| `quote` | Exact price before deploying: add-ons, Windows license, VAT | no key needed |
+| `list_currencies` | Coins and networks accepted for top-ups | no key needed |
 | `list_servers` | Your servers with status and IP addresses | read-only ok |
 | `get_server` | One server, including its SSH host key fingerprint | read-only ok |
 | `get_balance` | Balance, monthly cost and how long the balance lasts | read-only ok |
+| `get_payment` | Status of a top-up | read-only ok |
+| `top_up` | Create a crypto payment to the balance — you pay from your own wallet | full access |
+| `get_credentials` | Login user and password for SSH (secret) | full access |
 | `create_server` | Deploy a server — charges the balance | full access |
 | `reboot_server` / `stop_server` / `start_server` | Power actions | full access |
+| `reinstall_server` | Wipe the disk and reinstall the OS (asks for the label) | full access |
+| `change_ip` | New public IPv4, data kept, one-time fee (asks for the label) | full access |
 | `destroy_server` | Delete a server and all its data | full access |
 
 ## Example prompts
@@ -94,6 +101,7 @@ Ready-to-copy files are in [`examples/`](examples).
 - Deploying charges your balance and destroying deletes all data; both tools carry MCP annotations
   (`destructiveHint`, `openWorldHint`) so clients ask you before running them.
 - `destroy_server` only works when the agent repeats the server’s label (`confirm_label`).
+- `reinstall_server` and `change_ip` also need the label; `top_up` only creates a payment — you send it from your wallet.
 - Retried `create_server` calls (same arguments within 10 minutes) return the same server instead of a second bill.
 - Read-only keys can’t see or call any write tool. Revoke keys any time in the dashboard.
 
