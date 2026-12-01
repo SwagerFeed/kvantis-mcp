@@ -6,12 +6,13 @@ up — on **Vultr, Hetzner, DigitalOcean and Linode**, paid from one prepaid bal
 
 - **Endpoint:** `https://api.kvantis.org/mcp`
 - **Transport:** Streamable HTTP (remote, nothing to install)
-- **Auth:** your Kvantis API key in `Authorization: Bearer <key>`
+- **Auth:** none for the catalog (plans, regions, OS); your Kvantis API key in `Authorization: Bearer <key>` for servers and balance
 - **Registry:** [`io.github.SwagerFeed/kvantis`](https://registry.modelcontextprotocol.io/v0/servers?search=kvantis)
 - **Docs:** [kvantis.org/mcp](https://kvantis.org/mcp)
 
 ## Get an API key
 
+The catalog works without a key, so an agent can compare plans and regions before you sign up.
 Sign up at [kvantis.org](https://kvantis.org/register), then create a key in **Dashboard → API keys**.
 A **read-only** key only exposes the read tools — a safe default for agents that just watch servers and balance.
 
@@ -70,9 +71,9 @@ Ready-to-copy files are in [`examples/`](examples).
 
 | Tool | What it does | Key |
 |---|---|---|
-| `list_plans` | Plans (Atom, Spark, Core, Turbo, Titan): vCPU, RAM, disk, traffic, monthly and hourly price, regions | read-only ok |
-| `list_regions` | Data-center locations in 35+ cities | read-only ok |
-| `list_os` | Installable operating systems | read-only ok |
+| `list_plans` | Plans (Atom, Spark, Core, Turbo, Titan): vCPU, RAM, disk, traffic, monthly and hourly price, regions | no key needed |
+| `list_regions` | Data-center locations in 35+ cities | no key needed |
+| `list_os` | Installable operating systems | no key needed |
 | `list_servers` | Your servers with status and IP addresses | read-only ok |
 | `get_server` | One server, including its SSH host key fingerprint | read-only ok |
 | `get_balance` | Balance, monthly cost and how long the balance lasts | read-only ok |

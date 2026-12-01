@@ -3,7 +3,7 @@
   "name": "io.github.SwagerFeed/kvantis",
   "title": "Kvantis Cloud",
   "description": "Deploy and manage VPS, CPU and GPU servers paid in crypto (Vultr, Hetzner, DigitalOcean, Linode).",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "websiteUrl": "https://kvantis.org/mcp",
   "remotes": [
     {
@@ -12,8 +12,8 @@
       "headers": [
         {
           "name": "Authorization",
-          "description": "Bearer <your Kvantis API key> — create one at https://kvantis.org/dashboard/api-keys",
-          "isRequired": true,
+          "description": "Bearer <your Kvantis API key> — needed for your servers and balance; the catalog works without it. Create one at https://kvantis.org/dashboard/api-keys",
+          "isRequired": false,
           "isSecret": true
         }
       ]
