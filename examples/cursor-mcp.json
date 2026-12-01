@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kvantis": {
+      "url": "https://api.kvantis.org/mcp",
+      "headers": { "Authorization": "Bearer YOUR_KVANTIS_API_KEY" }
+    }
+  }
+}

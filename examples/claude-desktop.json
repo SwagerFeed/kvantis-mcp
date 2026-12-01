@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "kvantis": {
+      "command": "npx",
+      "args": ["mcp-remote", "https://api.kvantis.org/mcp", "--header", "Authorization: Bearer YOUR_KVANTIS_API_KEY"]
+    }
+  }
+}
